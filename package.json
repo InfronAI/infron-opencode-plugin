@@ -1,0 +1,28 @@
+{
+  "name": "infron-opencode-plugin",
+  "version": "0.2.0",
+  "description": "Integrate Infron text, media and search APIs, choose models, configure routing and recover asynchronous jobs.",
+  "type": "module",
+  "license": "MIT",
+  "author": "InfronAI",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/InfronAI/infron-opencode-plugin.git"
+  },
+  "homepage": "https://github.com/InfronAI/infron-opencode-plugin#readme",
+  "keywords": [
+    "opencode-plugin",
+    "infron",
+    "agent-skills"
+  ],
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "skills"
+  ],
+  "scripts": {
+    "test": "node --test tests/plugin.test.js"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "skills": [
+    {
+      "name": "infron-llm",
+      "version": "0.2.0",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "infron-media",
+      "version": "0.2.0",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "infron-onboard",
+      "version": "0.2.0",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "infron-search",
+      "version": "0.2.0",
+      "files": [
+        "SKILL.md"
+      ]
+    }
+  ]
+}
